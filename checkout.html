@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Checkout - Luxora</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Checkout</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="cart.html">Cart</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Checkout Form</h2>
+      <form id="checkout-form">
+        <label>Name</label>
+        <input id="customer_name" required />
+        <label>Email</label>
+        <input id="email" type="email" required />
+        <label>Address</label>
+        <textarea id="address" required></textarea>
+        <button type="submit">Place Order</button>
+      </form>
+      <p id="checkout-msg"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Luxora</p>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Luxora Admin Panel</title>
+  <link rel="stylesheet" href="../admin/assets/css/admin-style.css">
+</head>
+<body>
+  <div id="login-area">
+    <h2>Admin Login</h2>
+    <input id="username" placeholder="Username">
+    <input id="password" placeholder="Password" type="password">
+    <button onclick="login()">Login</button>
+    <p id="error"></p>
+  </div>
+
+  <div id="dashboard" style="display:none;">
+    <h1>Admin Dashboard</h1>
+    <section>
+      <h2>Add Product</h2>
+      <input id="p-name" placeholder="Product name">
+      <input id="p-price" placeholder="Price">
+      <input id="p-image" placeholder="Image URL">
+      <textarea id="p-desc" placeholder="Description"></textarea>
+      <button onclick="addProduct()">Add</button>
+    </section>
+
+    <section>
+      <h2>Products</h2>
+      <div id="admin-products"></div>
+    </section>
+
+    <section>
+      <h2>Orders</h2>
+      <div id="admin-orders"></div>
+    </section>
+
+    <button onclick="logout()">Logout</button>
+  </div>
+
+  <script src="../admin/assets/js/admin-script.js"></script>
+</body>
+</html>
